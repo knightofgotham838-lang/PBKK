@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Budi Santoso",
+        "username": "customer",
+        "email": "user@shopease.test",
+        "password_hash": "$2y$12$yuyUK.KjwcPTrb2OeGfFtez7GtuGvJODyVtb4P7dM21PdRSXcDQPe",
+        "role": "customer",
+        "is_active": true,
+        "created_at": "2026-12-13 16:52:40"
+    },
+    {
+        "id": 2,
+        "name": "Siti Rahma",
+        "username": "siti",
+        "email": "siti@shopease.test",
+        "password_hash": "$2y$12$rVn8rwwL.KRL8.lgcXo5QeyDMMJNgD/zXeP5U1eoGuttAEW11vY52",
+        "role": "customer",
+        "is_active": true,
+        "created_at": "2026-12-13 16:52:40"
+    },
+    {
+        "id": 3,
+        "name": "Raka Pratama",
+        "username": "operator",
+        "email": "operator@shopease.test",
+        "password_hash": "$2y$12$apZ9VUm/npHY2cqxX9IMf.QZrdSjx7OqWI7qLl8NJ0kMKXNCc5E5q",
+        "role": "operator",
+        "is_active": true,
+        "created_at": "2026-12-13 16:52:40"
+    },
+    {
+        "id": 4,
+        "name": "Admin ShopEase",
+        "username": "admin",
+        "email": "admin@shopease.test",
+        "password_hash": "$2y$12$/4jHW79ivMPpDYuMa8wqa.wrcPvnys/vgTZGEtRdbr4fu1Mb3mlVq",
+        "role": "admin",
+        "is_active": true,
+        "created_at": "2026-12-13 16:52:40"
+    }
+]
