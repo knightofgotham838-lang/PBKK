@@ -1,0 +1,6 @@
+/* Studio Halo base stylesheet (dipakai bila mengaktifkan Vite build) */
+:root {
+    --studio-paper: #F7F3EC;
+    --studio-ink: #1B1917;
+    --studio-accent: #C84B31;
+}
